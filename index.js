@@ -5,3 +5,6 @@ const para = document.createElement("p");
 
 output.appendChild(para);
 
+while (i >= 0){
+    i--;
+}
