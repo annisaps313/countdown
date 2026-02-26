@@ -1,9 +1,10 @@
 let i = 10;
 
 const output = document.querySelector(".output");
-const para = document.createElement("p");
 
 while (i >= 0){
+    const para = document.createElement("p");
+
     if (i === 10){
         para.textContent = "Countdown 10";
     } else if (i === 0){
