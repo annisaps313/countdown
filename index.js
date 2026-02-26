@@ -10,5 +10,7 @@ do {
         para.textContent("Countdown 10");
     } else if (i === 0){
         para.textContent("Blast off!");
+    } else {
+        para.textContent(i)
     }
 } while (i >= 0)
