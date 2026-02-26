@@ -13,4 +13,6 @@ do {
     } else {
         para.textContent(i)
     }
+    
+    i--;
 } while (i >= 0)
